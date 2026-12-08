@@ -321,6 +321,20 @@ section[id] {
   color: #ffe15a;
 }
 
+.rules-note {
+  max-width: 46rem;
+  margin-top: 28px;
+  color: var(--muted);
+}
+
+.rules-note p + p {
+  margin-top: 14px;
+}
+
+.rules-note strong {
+  color: var(--yellow);
+}
+
 .tags {
   list-style: none;
   margin: 40px 0 0;
