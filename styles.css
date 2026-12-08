@@ -206,6 +206,29 @@ a {
   margin-top: 36px;
 }
 
+/* Page header (standalone pages) */
+.page-head {
+  padding: 84px 0 40px;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(255, 210, 30, 0.06), transparent 80%);
+}
+
+.page-head .eyebrow {
+  margin-bottom: 14px;
+}
+
+.page-head h1 {
+  font-size: clamp(2.4rem, 8vw, 4rem);
+  text-transform: uppercase;
+}
+
+.page-head .lead {
+  max-width: 38rem;
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
 /* Sections */
 section[id] {
   scroll-margin-top: 72px;
