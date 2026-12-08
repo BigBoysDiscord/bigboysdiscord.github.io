@@ -298,6 +298,31 @@ section[id] {
   color: #ffe15a;
 }
 
+.tags {
+  list-style: none;
+  margin: 40px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tags li {
+  padding: 9px 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  color: #d9d9e0;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.tags li:hover {
+  border-color: rgba(255, 210, 30, 0.55);
+  color: var(--yellow);
+}
+
 /* CTA */
 .cta {
   padding: 96px 0;
