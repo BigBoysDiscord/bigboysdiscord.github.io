@@ -169,7 +169,7 @@ a {
 
 .hero-logo {
   width: min(300px, 68vw);
-  margin: 0 auto 32px;
+  margin: 0 auto 16px;
   border-radius: 24px;
   overflow: hidden;
   border: 1px solid rgba(255, 210, 30, 0.22);
