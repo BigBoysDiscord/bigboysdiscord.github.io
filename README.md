@@ -22,14 +22,17 @@ Opening `index.html` directly from your file browser also works, but a local ser
 | -------------------- | ---------------------------------------------------------------------- |
 | `index.html`         | Home page: hero, what we're about, games we play, join prompt           |
 | `rules.html`         | Server rules                                                           |
+| `invite/index.html`  | Short join link: `/invite` sends visitors to the Discord invite        |
 | `styles.css`         | All the styling — the black and yellow palette is in `:root` at the top |
 | `assets/logo.png`    | Logo used in the header, hero and footer                               |
 | `assets/favicon.png` | Circular icon for the browser tab                                      |
 
 ## Editing
 
-- **The invite link** `https://discord.gg/9H2ghCQadn` is in every join button and call-to-action — five places across the two pages. Update all of them if it changes.
+- **The invite link** `https://discord.gg/9H2ghCQadn` is written in one file only: `invite/index.html`. Every join button on the site points to `invite/`, so a new invite only needs that one edit.
 - **The header and footer** are duplicated on each page. Adding a page means copying both, and adding its link to the nav on every page.
+- **The short join link** is `https://bigboysdiscord.github.io/invite`. GitHub Pages adds the trailing slash (`/invite/`) itself, and the page there redirects to Discord.
+- **Join buttons** use `invite/` (relative), not `/invite`, so the site still works when you open `index.html` straight from your file browser.
 - **Colours, spacing and the page width** come from the variables at the top of `styles.css`. Reuse them rather than hardcoding new hex values.
 - **Games we play** is a set of tags sorted by how widely the title is played, most popular first. Keep new additions roughly in that order.
 
