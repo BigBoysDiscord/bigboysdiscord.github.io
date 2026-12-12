@@ -1,0 +1,23 @@
+/*
+  DONATION LEADERBOARD DATA
+
+  This is the only file you need to edit when someone donates.
+
+  Add one line per donation, like this:
+
+    { name: "Flay", amount: 10 },
+
+  - name:   how the donor should appear on the page.
+  - amount: the amount in US dollars. Numbers only, no "$".
+  - note:   optional small text under the name, e.g. "boost".
+
+  The page adds up every donation that has the same name, so a second
+  donation never replaces the first one. Order does not matter — the
+  page sorts the list by total, highest first.
+*/
+
+const DONATIONS = [
+  { name: "Fried Fries", amount: 77 },
+  { name: "Flay", amount: 30 },
+  { name: "Unklethebob", amount: 1.67 },
+];

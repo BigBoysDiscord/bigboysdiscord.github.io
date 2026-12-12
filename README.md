@@ -23,6 +23,7 @@ Opening `index.html` directly from your file browser also works, but a local ser
 - **The short join link** is `https://bigboysdiscord.github.io/invite`. GitHub Pages adds the trailing slash (`/invite/`) itself, and the page there redirects to Discord.
 - **Join buttons** use `invite/` (relative), not `/invite`, so the site still works when you open `index.html` straight from your file browser.
 - **Colours, spacing and the page width** come from the variables at the top of `styles.css`. Reuse them rather than hardcoding new hex values.
+- **The donation leaderboard** lives in `donate/donations.js`. Add one line per donation — `{ name: "Flay", amount: 10 },`. Amounts are in dollars, no `$`. The page adds up all lines with the same name and sorts the list by total, so a second donation never replaces the first. Add `note: "boost"` to mark boosts. `donate/leaderboard.js` draws the list and needs no edits.
 - **Games we play** is a set of tags sorted by how widely the title is played, most popular first. Keep new additions roughly in that order.
 
 ## Publishing
