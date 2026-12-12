@@ -16,17 +16,6 @@ Then open <http://127.0.0.1:8000>. On macOS or Linux, use `python3` instead of `
 
 Opening `index.html` directly from your file browser also works, but a local server is closer to the real thing — relative links and fonts behave identically.
 
-## Files
-
-| File                 | What's in it                                                           |
-| -------------------- | ---------------------------------------------------------------------- |
-| `index.html`         | Home page: hero, what we're about, games we play, join prompt           |
-| `rules.html`         | Server rules                                                           |
-| `invite/index.html`  | Short join link: `/invite` sends visitors to the Discord invite        |
-| `styles.css`         | All the styling — the black and yellow palette is in `:root` at the top |
-| `assets/logo.png`    | Logo used in the header, hero and footer                               |
-| `assets/favicon.png` | Circular icon for the browser tab                                      |
-
 ## Editing
 
 - **The invite link** `https://discord.gg/9H2ghCQadn` is written in one file only: `invite/index.html`. Every join button on the site points to `invite/`, so a new invite only needs that one edit.
