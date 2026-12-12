@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Bhineka";
+  src: url("assets/fonts/Bhineka.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --black: #08080a;
   --panel: #0f0f12;
@@ -30,9 +38,10 @@ body {
 h1,
 h2,
 h3 {
-  font-family: "Anton", "Inter", system-ui, sans-serif;
+  font-family: "Bhineka", "Anton", "Inter", system-ui, sans-serif;
   font-weight: 400;
   letter-spacing: 0.02em;
+  word-spacing: 0.25em;
   line-height: 1;
   margin: 0;
 }
@@ -187,7 +196,6 @@ a {
 
 .hero h1 {
   font-size: clamp(3rem, 11vw, 6.5rem);
-  text-transform: uppercase;
   line-height: 0.95;
 }
 
@@ -219,7 +227,6 @@ a {
 
 .page-head h1 {
   font-size: clamp(2.4rem, 8vw, 4rem);
-  text-transform: uppercase;
 }
 
 .page-head .lead {
@@ -241,7 +248,6 @@ section[id] {
 
 .section-title {
   font-size: clamp(1.9rem, 5vw, 2.75rem);
-  text-transform: uppercase;
 }
 
 .section-lead {
@@ -275,7 +281,6 @@ section[id] {
 
 .card h3 {
   font-size: 1.3rem;
-  text-transform: uppercase;
   color: var(--yellow);
 }
 
@@ -436,7 +441,6 @@ section[id] {
 
 .cta h2 {
   font-size: clamp(2rem, 6vw, 3.25rem);
-  text-transform: uppercase;
 }
 
 .cta p {
