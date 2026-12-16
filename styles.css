@@ -11,6 +11,9 @@
   --panel: #0f0f12;
   --line: #1e1e24;
   --yellow: #ffd21e;
+  --gold: #ffd21e;
+  --silver: #c9d2e0;
+  --bronze: #d08a52;
   --white: #ffffff;
   --muted: #9a9aa4;
   --wrap: 1080px;
@@ -38,7 +41,7 @@ body {
 h1,
 h2,
 h3 {
-  font-family: "Bhineka", "Anton", "Inter", system-ui, sans-serif;
+  font-family: "Bhineka", "Inter", system-ui, sans-serif;
   font-weight: 400;
   letter-spacing: 0.02em;
   word-spacing: 0.25em;
@@ -360,21 +363,63 @@ section[id] {
   border-radius: 12px;
 }
 
-.leaderboard li:first-child {
-  border-color: rgba(255, 210, 30, 0.55);
-  background: linear-gradient(180deg, rgba(255, 210, 30, 0.1), transparent 90%),
+.leaderboard li:nth-child(-n + 3) {
+  border-left-width: 4px;
+}
+
+.leaderboard li:nth-child(1) {
+  border-color: rgba(255, 210, 30, 0.65);
+  border-left-color: var(--gold);
+  background: linear-gradient(90deg, rgba(255, 210, 30, 0.16), transparent 65%),
     var(--panel);
+  box-shadow: 0 8px 26px rgba(255, 210, 30, 0.09);
+}
+
+.leaderboard li:nth-child(2) {
+  border-color: rgba(201, 210, 224, 0.55);
+  border-left-color: var(--silver);
+  background: linear-gradient(90deg, rgba(201, 210, 224, 0.13), transparent 65%),
+    var(--panel);
+  box-shadow: 0 8px 22px rgba(201, 210, 224, 0.06);
+}
+
+.leaderboard li:nth-child(3) {
+  border-color: rgba(208, 138, 82, 0.55);
+  border-left-color: var(--bronze);
+  background: linear-gradient(90deg, rgba(208, 138, 82, 0.14), transparent 65%),
+    var(--panel);
+  box-shadow: 0 8px 22px rgba(208, 138, 82, 0.06);
 }
 
 .leaderboard .rank {
-  font-family: "Anton", "Inter", system-ui, sans-serif;
-  font-size: 1.1rem;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
 
-.leaderboard li:first-child .rank {
-  color: var(--yellow);
+.leaderboard li:nth-child(-n + 3) .rank {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: #17140c;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.leaderboard li:nth-child(1) .rank {
+  background: linear-gradient(145deg, #ffe988, var(--gold) 55%, #b8860b);
+}
+
+.leaderboard li:nth-child(2) .rank {
+  background: linear-gradient(145deg, #f2f5fa, var(--silver) 55%, #7f8a9c);
+}
+
+.leaderboard li:nth-child(3) .rank {
+  background: linear-gradient(145deg, #f1bd92, var(--bronze) 55%, #8b552f);
 }
 
 .donor {
@@ -395,10 +440,23 @@ section[id] {
 }
 
 .leaderboard .amount {
-  font-family: "Anton", "Inter", system-ui, sans-serif;
+  font-family: "Inter", system-ui, sans-serif;
   font-size: 1.35rem;
+  font-weight: 700;
   color: var(--yellow);
   white-space: nowrap;
+}
+
+.leaderboard li:nth-child(1) .amount {
+  color: var(--gold);
+}
+
+.leaderboard li:nth-child(2) .amount {
+  color: var(--silver);
+}
+
+.leaderboard li:nth-child(3) .amount {
+  color: var(--bronze);
 }
 
 .leader-empty {
