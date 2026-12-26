@@ -293,6 +293,16 @@ section[id] {
   font-size: 0.98rem;
 }
 
+.card a {
+  color: var(--yellow);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.card a:hover {
+  color: #ffe15a;
+}
+
 .rules {
   list-style: none;
   max-width: 46rem;
@@ -561,6 +571,15 @@ section[id] {
   width: 32px;
   height: 32px;
   border-radius: 8px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a:hover {
+  color: var(--yellow);
 }
 
 @media (max-width: 900px) {
