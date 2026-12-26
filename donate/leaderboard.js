@@ -82,4 +82,13 @@
     row.appendChild(amount);
     list.appendChild(row);
   });
+
+  var total = document.getElementById("leaderboard-total");
+  if (total) {
+    var totalCents = donors.reduce(function (sum, donor) {
+      return sum + donor.cents;
+    }, 0);
+    total.textContent = "Total: " + money(totalCents) + " — Thanks for the support!";
+    total.hidden = false;
+  }
 })();
