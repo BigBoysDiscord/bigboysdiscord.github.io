@@ -18,6 +18,7 @@
 
 const DONATIONS = [
   { name: "Fried Fries", amount: 107 },
+  { name: "Benji The Ninji", amount: 81 },
   { name: "Flay", amount: 70 },
   { name: "MerryHalo", amount: 9 },
   { name: "Pepper Perks", amount: 75 },
